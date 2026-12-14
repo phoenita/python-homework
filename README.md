@@ -16,10 +16,7 @@
 | 8 | Базовые понятия статистики | [homework_08/homework_08.ipynb](homework_08/homework_08.ipynb) |
 | 9 | Случайные события и величины | [homework_09/homework_09.ipynb](homework_09/homework_09.ipynb) |
 | 10 | Корреляция и корреляционный анализ | [homework_10/homework_10.ipynb](homework_10/homework_10.ipynb) |
-
-## Тема 11. Классификация и кластеризация ирисов
-
-[Домашнее задание 5 с проверкой преподавателя](Домашнее%20задание%205%20с%20проверкой%20преподавателя/README.md) · Iris, LDA и KMeans. Данные встроены в scikit-learn, инструкция запуска находится в папке задания.
+| 11 | Homework 5 (Teacher Review): классификация и кластеризация | [iris.ipynb](homework_05_teacher_review/iris.ipynb) |
 
 ## Данные
 
@@ -29,8 +26,10 @@
 * `homework_08/` `horse_data.csv` и описание столбцов `horse_data.names`;
 * `homework_10/` `water.csv`, смертность и жёсткость воды в 61 городе Англии и Уэльса.
 
+В задании 11 используется встроенный набор Iris из `scikit-learn`. CSV не нужен.
+
 ## Запуск
 
 Локально нужен Python 3.12 и пакеты `pandas`, `numpy`, `matplotlib`, `seaborn`, `plotly`,
-`scipy`. В Google Colab достаточно загрузить ноутбук и файл данных в одну папку
+`scipy`, `scikit-learn`. В Google Colab достаточно загрузить ноутбук и, если нужен, файл данных в одну папку
 и выполнить все ячейки по порядку.
