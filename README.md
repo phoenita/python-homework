@@ -17,19 +17,3 @@
 | 9 | Случайные события и величины | [homework_09/homework_09.ipynb](homework_09/homework_09.ipynb) |
 | 10 | Корреляция и корреляционный анализ | [homework_10/homework_10.ipynb](homework_10/homework_10.ipynb) |
 | 11 | Homework 5 (Teacher Review): классификация и кластеризация | [Открыть в Google Colab](https://colab.research.google.com/github/phoenita/python-homework/blob/main/homework_05_teacher_review/iris.ipynb) · [iris.ipynb](homework_05_teacher_review/iris.ipynb) · [Условие и запуск](homework_05_teacher_review/) |
-
-## Данные
-
-Файлы с данными лежат в папках соответствующих заданий:
-
-* `homework_06/` и `homework_07/` `web_clients_correct.csv`, клиенты веб-портала;
-* `homework_08/` `horse_data.csv` и описание столбцов `horse_data.names`;
-* `homework_10/` `water.csv`, смертность и жёсткость воды в 61 городе Англии и Уэльса.
-
-В задании 11 используется встроенный набор Iris из `scikit-learn`. CSV не нужен.
-
-## Запуск
-
-Локально нужен Python 3.12 и пакеты `pandas`, `numpy`, `matplotlib`, `seaborn`, `plotly`,
-`scipy`, `scikit-learn`. В Google Colab достаточно загрузить ноутбук и, если нужен, файл данных в одну папку
-и выполнить все ячейки по порядку.
