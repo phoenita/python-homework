@@ -19,21 +19,6 @@
 | Подбор k и кластеризация | 6 |
 | **Всего** | **40** |
 
-## Запуск
-
-Откройте [iris.ipynb](iris.ipynb) в JupyterLab или Google Colab. Функция `load_iris(as_frame=True)` загружает [Iris из scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html). Скачивать CSV не нужно.
-
-**JupyterLab.** Для локального запуска с Python 3.12 откройте терминал в папке задания и выполните:
-
-```bash
-python -m pip install jupyterlab ipykernel pandas matplotlib scikit-learn
-python -m jupyterlab
-```
-
-В ноутбуке выберите ядро Python 3, затем **Kernel → Restart Kernel and Run All Cells**.
-
-**Google Colab.** Если ссылка не открывается, скачайте `iris.ipynb` и выберите в [Colab](https://colab.research.google.com/) «Файл → Загрузить блокнот».
-
 ## Как я проверила результат
 
 Из 150 ирисов я оставила 112 для обучения и 38 для проверки. С `stratify=y` доли трёх видов в обеих выборках получились почти одинаковыми. Чтобы повторить разбиение, я задала `random_state=42`.
