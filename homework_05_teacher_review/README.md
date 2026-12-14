@@ -1,6 +1,6 @@
 # Homework 5 (Teacher Review)
 
-**[Открыть в Google Colab](https://colab.research.google.com/github/phoenita/python-homework/blob/main/homework_05_teacher_review/iris.ipynb)** · [Ноутбук для Jupyter](iris.ipynb)
+**[Открыть в Google Colab](https://colab.research.google.com/github/phoenita/python-homework/blob/main/homework_05_teacher_review/iris.ipynb)** или [Ноутбук для Jupyter](iris.ipynb)
 
 Таблицы и три графика уже сохранены под ячейками. Их можно посмотреть без запуска. Чтобы повторить расчёты в Colab, выберите «Среда выполнения → Выполнить все».
 
