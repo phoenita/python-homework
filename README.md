@@ -16,7 +16,7 @@
 | 8 | Базовые понятия статистики | [homework_08/homework_08.ipynb](homework_08/homework_08.ipynb) |
 | 9 | Случайные события и величины | [homework_09/homework_09.ipynb](homework_09/homework_09.ipynb) |
 | 10 | Корреляция и корреляционный анализ | [homework_10/homework_10.ipynb](homework_10/homework_10.ipynb) |
-| 11 | Homework 5 (Teacher Review): классификация и кластеризация | [iris.ipynb](homework_05_teacher_review/iris.ipynb) |
+| 11 | Homework 5 (Teacher Review): классификация и кластеризация | [Открыть в Google Colab](https://colab.research.google.com/github/phoenita/python-homework/blob/main/homework_05_teacher_review/iris.ipynb) · [iris.ipynb](homework_05_teacher_review/iris.ipynb) · [Условие и запуск](homework_05_teacher_review/) |
 
 ## Данные
 

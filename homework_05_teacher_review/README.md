@@ -1,5 +1,9 @@
 # Homework 5 (Teacher Review)
 
+**[Открыть в Google Colab](https://colab.research.google.com/github/phoenita/python-homework/blob/main/homework_05_teacher_review/iris.ipynb)** · [Ноутбук для Jupyter](iris.ipynb)
+
+Таблицы и три графика уже сохранены под ячейками. Их можно посмотреть без запуска. Чтобы повторить расчёты в Colab, выберите «Среда выполнения → Выполнить все».
+
 ## Условие
 
 Загрузить Iris с помощью `load_iris` и оставить только длину и ширину чашелистика. Обучить LDA определять вид ириса и получить точность (accuracy) выше 0,70 на отдельной стратифицированной тестовой выборке. Показать на графике прогнозы для тестовых данных и центры трёх классов.
@@ -28,7 +32,7 @@ python -m jupyterlab
 
 В ноутбуке выберите ядро Python 3, затем **Kernel → Restart Kernel and Run All Cells**.
 
-**Google Colab.** В [Colab](https://colab.research.google.com/) выберите «Файл → Загрузить блокнот», укажите файл и нажмите «Среда выполнения → Выполнить все». Если не хватает библиотек, добавьте в начало ячейку с `%pip install pandas matplotlib scikit-learn`, выполните её, перезапустите сеанс и запустите все ячейки заново.
+**Google Colab.** Если ссылка не открывается, скачайте `iris.ipynb` и выберите в [Colab](https://colab.research.google.com/) «Файл → Загрузить блокнот».
 
 ## Как я проверила результат
 
